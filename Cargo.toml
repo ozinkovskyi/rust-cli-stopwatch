@@ -1,0 +1,19 @@
+[package]
+name = "stopwatch"
+version = "0.3.2"
+edition = "2021"
+authors = ["me <me@example.com>"]
+description = "Terminal stopwatch with laps + pause/resume"
+license = "MIT"
+repository = "https://github.com/ozinkovskyi/rust-cli-stopwatch"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+ratatui = "0.29"
+crossterm = "0.28"
+anyhow = "1.0"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
